@@ -1,0 +1,22 @@
+[
+  {
+    "GymId": 4,
+    "Name": "string",
+    "Address": "string"
+  },
+  {
+    "GymId": 6,
+    "Name": "string",
+    "Address": "string"
+  },
+  {
+    "GymId": 7,
+    "Name": "  \u043C\u0432\u0456\u043C\u0432  ",
+    "Address": "string"
+  },
+  {
+    "GymId": 8,
+    "Name": "11111",
+    "Address": "string"
+  }
+]

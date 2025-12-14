@@ -1,0 +1,38 @@
+[
+  {
+    "MemberId": 1,
+    "GymId": 4,
+    "FirstName": "string",
+    "LastName": "string",
+    "Email": "string@\u0441.\u0441",
+    "Phone": "0964321103",
+    "Age": 1
+  },
+  {
+    "MemberId": 2,
+    "GymId": 4,
+    "FirstName": "string",
+    "LastName": "string",
+    "Email": "string@\u0430\u0443.\u0430\u0443",
+    "Phone": "1234567890",
+    "Age": 5
+  },
+  {
+    "MemberId": 3,
+    "GymId": 6,
+    "FirstName": "string",
+    "LastName": "string",
+    "Email": "string@d.gr",
+    "Phone": "1234567890",
+    "Age": 5
+  },
+  {
+    "MemberId": 4,
+    "GymId": 6,
+    "FirstName": "string",
+    "LastName": "string",
+    "Email": "string@d.gr",
+    "Phone": "1234567890",
+    "Age": 55
+  }
+]
